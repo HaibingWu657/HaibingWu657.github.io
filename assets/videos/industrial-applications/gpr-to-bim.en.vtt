@@ -1,0 +1,79 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:02.874
+Concrete hides its reinforcement.
+
+2
+00:00:03.675 --> 00:00:05.138
+Does it match the design?
+
+3
+00:00:07.600 --> 00:00:12.427
+Ground-penetrating radar records echoes
+as the antenna moves along the surface.
+
+4
+00:00:13.228 --> 00:00:15.530
+Each position contributes a new trace,
+
+5
+00:00:15.555 --> 00:00:18.375
+building a continuous image of the structure beneath.
+
+6
+00:00:21.600 --> 00:00:25.470
+Repeating reflections indicate reinforcement beneath the surface.
+
+7
+00:00:26.271 --> 00:00:31.497
+Along this scan, twenty-six stored estimates
+locate positions linked to BIM elements.
+
+8
+00:00:33.600 --> 00:00:38.600
+Linked to BIM, estimates update bar
+positions, retaining design shapes.
+
+9
+00:00:39.401 --> 00:00:40.798
+Gold shows the design;
+
+10
+00:00:40.917 --> 00:00:44.574
+cyan shows the GPR-informed model, in the same view.
+
+11
+00:00:46.600 --> 00:00:50.098
+Every matched bar can now be compared with its design position.
+
+12
+00:00:50.898 --> 00:00:55.885
+Across this scan, the mean absolute along-scan
+difference is eight point one millimetres.
+
+13
+00:00:59.600 --> 00:01:02.885
+The largest difference is twenty-six point one millimetres.
+
+14
+00:01:03.686 --> 00:01:06.133
+A closer view makes inspection easier.
+
+15
+00:01:08.600 --> 00:01:15.063
+Across eleven scans, one hundred and one stored
+observations link to thirty-nine distinct BIM elements.
+
+16
+00:01:15.864 --> 00:01:17.872
+Each retains its scan identity.
+
+17
+00:01:20.600 --> 00:01:25.201
+Measured signals become traceable models,
+helping engineers focus their review.
+
+18
+00:01:26.002 --> 00:01:28.276
+From radar to informed inspection.

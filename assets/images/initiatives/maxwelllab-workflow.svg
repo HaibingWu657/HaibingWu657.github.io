@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title description">
+  <title id="title">MaxwellLab AI co-scientists for open problems in electromagnetics</title>
+  <desc id="description">AI co-scientists generate hypotheses, derive models, critique reasoning and validate conclusions in an iterative workflow for exploring open electromagnetic problems. This is a conceptual illustration of the project.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#7896ab" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="960" height="540" fill="#f8fafc"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="480" y="77" fill="#526b7e" font-size="33" letter-spacing="3">AI CO-SCIENTISTS</text>
+    <g fill="none" stroke="#7896ab" stroke-width="3" marker-end="url(#arrow)">
+      <path d="M 387 181 H 570"/>
+      <path d="M 735 226 V 337"/>
+      <path d="M 573 390 H 390"/>
+      <path d="M 225 345 V 234"/>
+    </g>
+    <g fill="#fff" stroke="#d6e1e9" stroke-width="2">
+      <rect x="80" y="128" width="290" height="108" rx="12"/>
+      <rect x="590" y="128" width="290" height="108" rx="12"/>
+      <rect x="590" y="336" width="290" height="108" rx="12"/>
+      <rect x="80" y="336" width="290" height="108" rx="12"/>
+    </g>
+    <g fill="#294b64" font-size="41">
+      <text x="225" y="196">Hypothesize</text>
+      <text x="735" y="196">Derive</text>
+      <text x="735" y="405">Critique</text>
+      <text x="225" y="405">Validate</text>
+    </g>
+    <text x="480" y="287" fill="#176b9b" font-size="36">Open problems</text>
+    <text x="480" y="503" fill="#657b8d" font-size="29">Reasoning · Physics-based validation</text>
+  </g>
+</svg>
