@@ -1,3 +1,4 @@
 User-agent: *
-Disallow: /
+Allow: /
+Sitemap: https://haibingwu657.github.io/sitemap.xml
 
